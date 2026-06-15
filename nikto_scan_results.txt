@@ -1,0 +1,27 @@
+---------------------------------------------------------------------------
+Nikto v2.5.0
+---------------------------------------------------------------------------
++ Target IP:          127.0.0.1
++ Target Hostname:    localhost
++ Target Port:        80
++ Start Time:         2026-06-15 06:49:17 (GMT-4)
+---------------------------------------------------------------------------
++ Server: Apache/2.4.67 (Debian)
++ /: The anti-clickjacking X-Frame-Options header is not present.
+  See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
++ /: The X-Content-Type-Options header is not set. This could allow the user
+  agent to render the content of the site in a different fashion to the MIME type.
+  See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ /: Server may leak inodes via ETags, header found with file /,
+  inode: 29cf, size: 6, mtime: Mon Jun 15 2026
++ /cvename.cgi?name=CVE-2003-1418
++ OPTIONS: Allowed HTTP Methods: GET, POST, OPTIONS, HEAD
++ /server-status: This reveals Apache information.
+  Comment out appropriate line in the Apache config - OSVDB-561
++ /test.php: This might be interesting.
++ 7850 requests: 0 error(s) and 6 item(s) reported on remote host
++ End Time:           2026-06-15 06:49:35 (GMT-4) (18 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+---------------------------------------------------------------------------
